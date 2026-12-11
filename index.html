@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfólio profissional de Engenharia de Software.">
+
+    <title>Fernanda Pereira | Engenheira de Software</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Fernanda<span>Pereira.</span></a>
+
+            
+                <ul class="nav-links">
+        <li><a href="#inicio" data-i18n="nav-home">Início</a></li>
+        <li><a href="#sobre" data-i18n="nav-about">Sobre</a></li>
+        <li><a href="#habilidades" data-i18n="nav-skills">Habilidades</a></li>
+        <li><a href="#projetos" data-i18n="nav-projects">Projetos</a></li>
+        <li><a href="#contato" data-i18n="nav-contact">Contato</a></li>
+                </ul>
+
+
+            <button id="language-btn" type="button">EN</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p data-i18n="hero-welcome">OLÁ, SEJA BEM-VINDO(A)</p>
+
+                <h1 data-i18n="hero-title">Transformando ideias em soluções digitais.</h1>
+
+                <h2 data-i18n="hero-role">Estudante de Engenharia de Software</h2>
+
+                <p>
+                    <span data-i18n="hero-description">Tecnologia, criatividade e desenvolvimento construindo novas possibilidades.</span>
+                </p>
+
+                <a href="#projetos" class="btn" data-i18n="hero-button">Conheça meus projetos</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/images/perfil.jpg" alt="Foto profissional">
+            </div>
+        </section>
+         
+            <section id="sobre" class="about">
+    <div class="about-content">
+        <p class="section-subtitle" data-i18n="about-subtitle">CONHEÇA MINHA TRAJETÓRIA</p>
+
+        <h2 data-i18n="about-title">Sobre mim</h2>
+
+        <p data-i18n="about-p1">Sou estudante de Engenharia de Software e monitora de informática, com interesse em desenvolvimento de sistemas, tecnologia e computação em nuvem.</p>
+
+        <p data-i18n="about-p2">Busco constantemente ampliar meus conhecimentos em programação, infraestrutura, desenvolvimento web e criação de soluções digitais.</p>
+
+        <p data-i18n="about-p3">Acredito que a tecnologia é uma ferramenta de transformação e estou sempre em busca de novos desafios e aprendizados.</p>
+    </div>
+</section>
+
+
+        
+           <section id="habilidades" class="skills">
+
+    <p class="section-subtitle" data-i18n="skills-subtitle">TECNOLOGIAS E CONHECIMENTOS</p>
+
+    <h2 data-i18n="skills-title">Minhas Habilidades</h2>
+
+    <p class="skills-description" data-i18n="skills-description">Ferramentas e tecnologias que fazem parte da minha jornada na Engenharia de Software.</p>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="devicon-python-plain"></i>
+            <h3>Python, C#,C++ & Java</h3>
+            <p data-i18n="skill-python">Programação</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="devicon-amazonwebservices-plain"></i>
+            <h3>AWS</h3>
+            <p data-i18n="skill-aws">Computação em nuvem</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="devicon-terraform-plain"></i>
+            <h3>Terraform</h3>
+            <p data-i18n="skill-terraform">Infraestrutura como código</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="devicon-postgresql-plain"></i>
+            <h3>PostgreSQL</h3>
+            <p data-i18n="skill-database">Banco de dados</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="devicon-github-plain"></i>
+            <h3>GitHub</h3>
+            <p data-i18n="skill-git">Versionamento</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="devicon-html5-plain"></i>
+            <h3>HTML, CSS & JavaScript</h3>
+            <p data-i18n="skill-web">Desenvolvimento web</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <section id="projetos" class="projects">
+    <p class="section-subtitle" data-i18n="projects-subtitle">PORTFÓLIO PROFISSIONAL</p>
+
+    <h2 data-i18n="projects-title">Projetos em Destaque</h2>
+
+    <p class="projects-description" data-i18n="projects-description">
+        Projetos acadêmicos e experiências práticas desenvolvidos
+        durante minha jornada em Engenharia de Software.
+    </p>
+
+    <div class="projects-container">
+
+        <!-- PROJETO 1 -->
+        <article class="project-card">
+            <div class="project-image">
+                <span>☁️</span>
+            </div>
+
+            <div class="project-content">
+                <span class="project-category" data-i18n="project-aws-category">CLOUD COMPUTING</span>
+
+                <h3 data-i18n="project-aws-title">Infraestrutura AWS</h3>
+
+                <p data-i18n="project-aws-description">Construção e configuração de uma arquitetura em nuvem utilizando serviços da Amazon Web Services, com foco em redes, segurança e disponibilidade.</p>
+
+                <div class="project-tags">
+                    <span>AWS</span>
+                    <span>VPC</span>
+                    <span>EC2</span>
+                    <span>S3</span>
+                </div>
+
+                <button class="project-button"
+                    onclick="abrirProjeto('aws')">
+                    <span data-i18n="project-details-button">Ver detalhes</span> <span>→</span>
+                </button>
+            </div>
+        </article>
+
+        <!-- PROJETO 2 -->
+        <article class="project-card">
+            <div class="project-image">
+                <span>📊</span>
+            </div>
+
+            <div class="project-content">
+                <span class="project-category" data-i18n="project-dashboard-category">DESENVOLVIMENTO WEB</span>
+
+                <h3 data-i18n="project-dashboard-title">Dashboard Econômico</h3>
+
+                <p data-i18n="project-dashboard-description">Aplicação web para consulta e visualização de indicadores econômicos, utilizando Python, Flask e banco de dados PostgreSQL.</p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>PostgreSQL</span>
+                </div>
+
+                <button class="project-button"
+                    onclick="abrirProjeto('dashboard')">
+                    <span data-i18n="project-details-button">Ver detalhes</span> <span>→</span>
+                </button>
+            </div>
+        </article>
+
+        <!-- PROJETO 3 -->
+        <article class="project-card">
+            <div class="project-image">
+                <span>⚙️</span>
+            </div>
+
+            <div class="project-content">
+                <span class="project-category" data-i18n="project-terraform-category">AUTOMAÇÃO E DEVOPS</span>
+
+                <h3 data-i18n="project-terraform-title">Infraestrutura como Código</h3>
+
+                <p data-i18n="project-terraform-description">Automação do provisionamento de infraestrutura utilizando Terraform e GitHub Actions, aplicando conceitos de IaC e CI/CD.</p>
+
+                <div class="project-tags">
+                    <span>Terraform</span>
+                    <span>GitHub</span>
+                    <span>CI/CD</span>
+                </div>
+
+                <button class="project-button"
+                    onclick="abrirProjeto('terraform')">
+                    <span data-i18n="project-details-button">Ver detalhes</span> <span>→</span>
+                </button>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- ÁREA DE DETALHES -->
+    <div id="project-details" class="project-details">
+        <button class="close-details" onclick="fecharProjeto()">
+            ×
+        </button>
+
+        <span id="detail-category" class="project-category"></span>
+        <h3 id="detail-title"></h3>
+        <p id="detail-description"></p>
+
+        <h4 data-i18n="detail-activities-title">Principais atividades</h4>
+        <ul id="detail-activities"></ul>
+
+        <h4 data-i18n="detail-tech-title">Tecnologias utilizadas</h4>
+        <div id="detail-tags" class="project-tags"></div>
+    </div>
+
+</section>
+
+
+
+<section id="contato" class="contact">
+    <div class="section-header">
+        <span class="section-subtitle" data-i18n="contact-subtitle">VAMOS CONVERSAR</span>
+        <h2><span data-i18n="contact-title">Entre em contato</span></h2>
+        <p data-i18n="contact-description">Tem alguma oportunidade, projeto ou ideia? Será um prazer conversar com você.</p>
+    </div>
+    <div class="contact-container">
+        <a class="contact-card" href="mailto:pereirasouzafernanda68@gmail.com">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <div>
+                <h3>E-mail</h3>
+                <p class="contact-detail">pereirasouzafernanda68@gmail.com</p>
+                <p class="contact-hint" data-i18n="email-description">Clique para enviar uma mensagem</p>
+            </div>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/fernanda-pereira-599004312/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">in</span>
+            <div>
+                <h3>LinkedIn</h3>
+                <p class="contact-detail">fernanda-pereira-599004312</p>
+                <p class="contact-hint" data-i18n="linkedin-description">Clique para acessar meu perfil</p>
+            </div>
+        </a>
+        <a class="contact-card" href="https://github.com/nandatrabalho24-byte" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">⌘</span>
+            <div>
+                <h3>GitHub</h3>
+                <p class="contact-detail">@nandatrabalho24-byte</p>
+                <p class="contact-hint" data-i18n="github-description">Clique para conhecer meus projetos</p>
+            </div>
+        </a>
+    </div>
+</section>
+
+
+    </main>
+
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>
+            © 2026 <span>Fernanda Pereira</span>.
+            Todos os direitos reservados.
+        </p>
+
+        <p class="footer-subtitle">
+            <span data-i18n="footer-description">Desenvolvido com dedicação e tecnologia.</span>
+        </p>
+
+        <a href="#inicio" class="back-to-top">
+            <span data-i18n="back-top">Voltar ao topo ↑</span>
+        </a>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
